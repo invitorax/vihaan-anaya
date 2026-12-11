@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#eadac2">
+<meta name="description" content="The wedding invitation of Vihaan and Anaya in Udaipur.">
+<title>Vihaan &amp; Anaya · Wedding Invitation</title>
+<link rel="preload" as="image" href="assets/intro/door-left.png?v=4">
+<link rel="preload" as="image" href="assets/intro/door-right.png?v=4">
+<link rel="stylesheet" href="style.css?v=5">
+<link rel="stylesheet" href="motion.css?v=7">
+<link rel="stylesheet" href="recording.css?v=5">
+<link rel="stylesheet" href="sequence.css?v=5">
+<noscript><style>.stage-doors,.stage-curtains,.valance{display:none!important}.film[data-state="closed"] .film-poster{display:none}.film[data-state="closed"] .film-title{visibility:visible;opacity:1;transform:none}.film[data-state="closed"] .scroll{display:flex}</style></noscript>
+<script defer src="invitation-config.js?v=5"></script>
+<script defer src="entrance.js?v=5"></script>
+<script defer src="invitation.js?v=7"></script>
+<script defer src="details.js?v=5"></script>
+<script defer src="motion.js?v=7"></script>
+</head>
+<body>
+<svg class="shape-definitions" aria-hidden="true" width="0" height="0" focusable="false"><defs>
+<clipPath id="scratch-heart" clipPathUnits="objectBoundingBox"><path d="M .5 .996 C .36 .88 .013 .61 .003 .342 C -.006 .15 .094 .027 .244 .018 C .364 .01 .439 .075 .5 .182 C .561 .075 .636 .01 .756 .018 C .906 .027 1.006 .15 .997 .342 C .987 .61 .64 .88 .5 .996 Z"/></clipPath>
+</defs></svg>
+<main class="invitation">
+  <header class="film" id="top" data-state="closed">
+    <div class="scene-art" aria-hidden="true">
+      <img class="film-still" src="assets/intro/intro-end.webp" alt="" width="1080" height="1920" fetchpriority="high">
+      <div class="stage-curtains">
+        <img class="cloth-left" src="assets/intro/curtain-left.png?v=4" alt="" width="768" height="2400">
+        <img class="cloth-right" src="assets/intro/curtain-right.png?v=4" alt="" width="768" height="2400">
+        <canvas id="silk"></canvas>
+      </div>
+      <img class="valance" src="assets/intro/pearl-valance.png?v=4" alt="" width="2160" height="494">
+      <div class="door-glow"></div>
+      <div class="stage-doors">
+        <div class="leaf leaf-left"><img src="assets/intro/door-left.png?v=4" alt="" width="1080" height="3840" fetchpriority="high"></div>
+        <div class="leaf leaf-right"><img src="assets/intro/door-right.png?v=4" alt="" width="1080" height="3840" fetchpriority="high"></div>
+      </div>
+    </div>
+    <button type="button" id="open" class="open" hidden><span>Tap to open</span></button>
+    <button type="button" class="film-control" id="skip" hidden>Skip intro</button>
+    <div class="motes" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="fountain-glow" aria-hidden="true"><i></i><i></i><i></i></div>
+    <div class="film-title" id="cover-title">
+      <p class="family-intro">Together with their families</p>
+      <h1 tabindex="-1" id="cover-names" aria-label="Vihaan and Anaya">
+        <span class="written-name" id="cover-first" aria-hidden="true">Vihaan</span>
+        <span class="cover-amp" aria-hidden="true">&amp;</span>
+        <span class="written-name" id="cover-second" aria-hidden="true">Anaya</span>
+      </h1>
+      <img class="cover-divider" src="assets/lettering/flourish.png" alt="" width="1000" height="132">
+      <p class="eyebrow getting-married">Are getting married</p>
+    </div>
+    <a class="film-control scroll" id="scroll-invite" href="#details">Scroll <span aria-hidden="true">↓</span></a>
+  </header>
+
+  <div id="invitation-body">
+    <section class="section blessing" id="details" aria-label="Wedding invitation">
+      <div class="jhumars" aria-hidden="true">
+        <img src="assets/decor/jhumar.webp" alt="" width="366" height="1464">
+        <img src="assets/decor/jhumar.webp" alt="" width="366" height="1464">
+        <img src="assets/decor/jhumar.webp" alt="" width="366" height="1464">
+      </div>
+      <div class="blessing-card">
+        <p class="devanagari invocation" lang="sa">॥ श्री गणेशाय नमः ॥</p>
+        <p class="devanagari verse" lang="sa"><span>वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ ।</span><span>निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा ॥</span></p>
+        <p class="invitation-lines"><span>With the blessings of Lord Ganesha</span><span>we request the honour of your presence</span><span>at the wedding celebration of</span></p>
+        <img class="divider" src="assets/decor/divider.webp" alt="" width="1000" height="132" loading="lazy">
+        <h2 class="family-name" id="first-name">Vihaan</h2>
+        <p id="first-family">Son of Shri Rajiv Kapoor &amp; Smt. Meera Kapoor</p>
+        <span class="amp" aria-hidden="true">&amp;</span>
+        <h2 class="family-name" id="second-name">Anaya</h2>
+        <p id="second-family">Daughter of Shri Arvind Shah &amp; Smt. Kavita Shah</p>
+        <img class="divider" src="assets/decor/divider.webp" alt="" width="1000" height="132" loading="lazy">
+        <time id="invitation-date" class="invitation-date"></time>
+        <p class="eyebrow wedding-label">Shubh Vivah</p>
+        <p id="invitation-venue"></p>
+      </div>
+    </section>
+
+    <section class="section save-date" aria-labelledby="save-title">
+      <p class="eyebrow">Save the date</p>
+      <h2 id="save-title">Scratch to Reveal</h2>
+      <img class="small-flourish" src="assets/lettering/flourish.png" alt="">
+      <div class="scratch-card">
+        <svg class="heart-edge" viewBox="0 0 100 90" aria-hidden="true">
+          <path d="M50 88.2 C36 78 2.2 54 1.2 30.5 C0.4 13.5 10 2.6 24.6 1.8 C36.2 1.2 43.8 7 50 16.6 C56.2 7 63.8 1.2 75.4 1.8 C90 2.6 99.6 13.5 98.8 30.5 C97.8 54 64 78 50 88.2 Z" fill="none" stroke="#c8a96e" stroke-width="1.4"/>
+          <path d="M50 84.5 C37 75 5.2 52 4.2 30.8 C3.5 15.6 12 5.4 24.8 4.8 C35.5 4.2 43 9.8 50 19.2 C57 9.8 64.5 4.2 75.2 4.8 C88 5.4 96.5 15.6 95.8 30.8 C94.8 52 63 75 50 84.5 Z" fill="none" stroke="#dfc693" stroke-width=".65"/>
+        </svg>
+        <div class="scratch-art">
+          <time class="scratch-date" id="scratch-date"></time>
+          <canvas id="scratch" width="480" height="420" hidden aria-hidden="true"></canvas>
+        </div>
+        <div class="heart-hand" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 11V6a2 2 0 0 0-4 0v4"/><path d="M14 10V4a2 2 0 0 0-4 0v6"/><path d="M10 10.5V6a2 2 0 0 0-4 0v8"/><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.9-5.9-2.3L3.7 17.3a2 2 0 0 1 2.8-2.8L8 16"/></svg></div>
+        <div class="heart-burst" id="heart-burst" aria-hidden="true"></div>
+      </div>
+      <p id="scratch-help" hidden>Scratch the card with your finger</p>
+      <button class="text-button" type="button" id="show-date" hidden>Reveal date</button>
+      <p class="date-after" id="date-after" hidden>We can’t wait to celebrate with you.</p>
+      <a class="action calendar" id="save-calendar" download="Wedding.ics" hidden>Save the date</a>
+    </section>
+
+    <section class="section functions" id="celebrations" aria-labelledby="events-title">
+      <p class="eyebrow">Join us for</p><h2 id="events-title">The Celebrations</h2>
+      <div id="event-list" class="events"></div>
+    </section>
+
+    <section class="section countdown" aria-labelledby="count-title">
+      <p class="eyebrow">Counting down to</p><h2 id="count-title">Our Forever</h2>
+      <div class="clock" role="timer" aria-label="Wedding countdown">
+        <span><b>00</b><small>Days</small></span><span><b>00</b><small>Hours</small></span>
+        <span><b>00</b><small>Minutes</small></span><span><b>00</b><small>Seconds</small></span>
+      </div>
+      <p id="count-note">Until we say “I do”</p>
+    </section>
+
+    <section class="section gallery" aria-labelledby="gallery-title">
+      <p class="eyebrow">Captured with love</p><h2 id="gallery-title">Our Moments</h2>
+      <figure class="current-photo">
+        <button class="photo-open" type="button" id="zoom-photo" aria-label="Open current photo full screen">
+          <img id="photo" src="assets/gallery/gallery-photo-01.webp" alt="The couple among carved stone pillars" width="800" height="1200" loading="lazy">
+          <img class="photo-frame" src="assets/gallery/gallery-frame-rect.webp" alt="" width="900" height="1180" loading="lazy">
+        </button>
+        <button class="round previous-photo" type="button" id="previous" aria-label="Previous photo">‹</button>
+        <button class="round next-photo" type="button" id="next" aria-label="Next photo">›</button>
+        <figcaption id="photo-caption" aria-live="polite"></figcaption>
+      </figure>
+      <div class="gallery-nav"><span id="photo-number" class="screen-reader" aria-live="polite"></span><div id="photo-dots" aria-hidden="true"></div></div>
+      <div class="thumbs" id="thumbs" aria-label="Choose a photo"></div>
+    </section>
+
+    <section class="section rsvp" id="rsvp" aria-labelledby="rsvp-title">
+      <p class="eyebrow" id="reply-by"></p><h2 id="rsvp-title">Will You Join Us?</h2>
+      <form id="rsvp-form">
+        <p>Your presence would make our day complete.</p>
+        <label for="guest">Your name</label>
+        <input id="guest" name="guest" placeholder="Full name" autocomplete="name" maxlength="100" required>
+        <label for="phone">Phone number <span class="optional">(optional)</span></label>
+        <input id="phone" name="phone" placeholder="+91 98765 43210" type="tel" autocomplete="tel" maxlength="32">
+        <fieldset><legend>Will you be there?</legend>
+          <div class="presence-options">
+            <label class="presence"><input name="response" type="radio" value="accept" checked required><span>Joyfully accept</span></label>
+            <label class="presence"><input name="response" type="radio" value="decline"><span>Regretfully decline</span></label>
+          </div>
+        </fieldset>
+        <div id="guest-count">
+          <label for="party">Number of guests</label>
+          <div class="stepper"><button type="button" class="round" id="fewer" aria-label="One fewer guest">−</button><input id="party" name="party" type="number" inputmode="numeric" value="1" min="1" max="10" required><button type="button" class="round" id="more" aria-label="One more guest">+</button></div>
+        </div>
+        <label for="message">A message for us <span class="optional">(optional)</span></label>
+        <textarea id="message" name="message" placeholder="Your blessings &amp; wishes…" rows="3" maxlength="500"></textarea>
+        <button class="action" type="submit" id="rsvp-action">Send RSVP</button>
+        <p class="status" id="form-status" role="status"></p>
+        <textarea id="rsvp-copy" rows="4" readonly hidden aria-label="RSVP message to copy"></textarea>
+      </form>
+    </section>
+
+    <footer class="farewell">
+      <div class="thanks-copy">
+        <p class="eyebrow">With love &amp; gratitude</p><h2>Thank You</h2>
+        <img class="small-flourish" src="assets/lettering/flourish.png" alt=""><p class="thanks-lines"><span>for your love and blessings.</span><span>Our celebration will not</span><span>be complete without you.</span></p><p class="signoff">With love,</p>
+        <p class="thanks-names" data-couple>Vihaan &amp; Anaya</p>
+        <p id="hashtag">&amp; the Kapoor and Shah families</p>
+      </div>
+
+      <div class="garden-panorama" aria-hidden="true"></div>
+      <div class="thanks-path">
+        <p class="eyebrow">Leave us a blessing</p>
+        <button type="button" class="action" id="wish"><span class="wish-symbol" aria-hidden="true">🦋</span> Send a blessing<span class="wish-puff" id="wish-puff" aria-hidden="true"></span></button>
+        <p id="wish-note">A butterfly will carry it up to us.</p>
+
+      </div>
+      <div class="footer-meta"><time id="footer-date"></time><span id="footer-venue"></span><p class="eyebrow footer-credit">Made with <span aria-hidden="true">♥</span> for our people</p><p class="footer-byline">Original invitation design by ShubhWeds.</p><button type="button" class="text-button" id="replay">Replay entrance</button></div>
+    </footer>
+  </div>
+</main>
+<button type="button" class="film-control sound" id="sound" aria-label="Play music" aria-pressed="false" title="Play music" hidden>♫</button>
+<audio id="score" loop preload="none" src="assets/audio/garden.ogg"></audio>
+<div class="petal-field" aria-hidden="true"></div>
+<button type="button" id="motion-toggle" class="motion-toggle" hidden aria-label="Pause animations" title="Pause animations"><span aria-hidden="true">❚❚</span></button>
+
+<dialog id="photo-dialog" aria-label="Gallery photo">
+  <button type="button" class="round dialog-close" id="close-photo" aria-label="Close photo">×</button>
+  <button type="button" class="round dialog-prev" id="dialog-prev" aria-label="Previous photo">‹</button>
+  <img id="enlarged" alt="">
+  <button type="button" class="round dialog-next" id="dialog-next" aria-label="Next photo">›</button>
+</dialog>
+<dialog id="wish-dialog" aria-labelledby="wish-title">
+  <form id="wish-form">
+    <h2 id="wish-title">Leave a blessing</h2>
+    <label for="wish-text">Your message</label>
+    <textarea id="wish-text" rows="4" maxlength="500" required></textarea>
+    <div class="dialog-actions"><button type="button" class="text-button" id="close-wish">Close</button><button type="submit" class="action" id="wish-action">Share blessing</button></div>
+    <p class="status" id="wish-status" role="status"></p>
+  </form>
+</dialog>
+<div class="butterfly" id="butterfly" hidden aria-hidden="true">
+  <img class="wing-left" src="assets/butterfly/butterfly-pink-wing-left.png" alt="">
+  <img class="wing-right" src="assets/butterfly/butterfly-pink-wing-right.png" alt="">
+  <img class="butterfly-body" src="assets/butterfly/butterfly-pink-body.png" alt="">
+</div>
+<noscript><p class="no-script">Enable JavaScript for the ceremony schedule, countdown, and RSVP.</p></noscript>
+</body>
+</html>
