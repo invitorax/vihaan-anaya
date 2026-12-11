@@ -21,11 +21,12 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;background:url("assets
 .stage-curtains canvas{position:absolute;inset:0;width:100%;height:100%;display:none}
 .stage-curtains.woven canvas{display:block}
 .stage-curtains.woven img{visibility:hidden}
-.stage-doors{perspective:135cqw;overflow:visible;transform-style:preserve-3d}
+.film[data-state="closed"] :is(.film-still,.stage-curtains,.valance){opacity:0}
+.stage-doors{perspective:135cqw;overflow:visible}
 .stage-doors::before{content:"";position:absolute;top:8%;bottom:8%;left:50%;width:4px;transform:translateX(-50%);background:linear-gradient(transparent,rgba(255,242,204,.85) 50%,transparent);opacity:0;pointer-events:none;z-index:2}
 .film[data-state="closed"] .stage-doors::before{animation:seam-shimmer 3.4s ease-in-out infinite}
 @keyframes seam-shimmer{0%,100%{opacity:.12}50%{opacity:.62}}
-.leaf{position:absolute;inset:0 auto 0 0;width:50.04%;transform-origin:0 50%;backface-visibility:hidden;transform-style:preserve-3d}
+.leaf{position:absolute;inset:0 auto 0 0;width:50.04%;background:#8f9674;transform-origin:0 50%;backface-visibility:hidden}
 .leaf-right{left:auto;right:0;transform-origin:100% 50%}
 .leaf::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#2a240d0a,#3d2f19b5);opacity:0;pointer-events:none}
 .leaf-right::after{background:linear-gradient(270deg,#2a240d0a,#3d2f19b5)}
