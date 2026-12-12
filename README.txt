@@ -1,43 +1,18 @@
-VIHAAN & ANAYA — THE GARDEN INVITATION
+VIHAAN & ANAYA — KANNADA & ENGLISH GARDEN INVITATION
 
-Extract the entire ZIP into one folder. Double-click index.html and open
-it in Chrome. On a desktop, mobile-preview.html shows a 390-pixel phone
-view. All of the invitation artwork, audio, fonts and animations run
-locally. Map searches, sending through WhatsApp and sharing via other
-apps use the services on the guest's device.
+Open index.html (or mobile-preview.html for a 390px phone frame) in Chrome.
+All artwork, audio, Kannada & English fonts, and animations run locally.
 
-Tap once anywhere on the sage doors. The two leaves hinge outward.
-Two separate champagne-silk curtains close the stage, then gather at
-their tiebacks. The fountain appears and the two names write on.
-Skip intro reveals the courtyard immediately. Replay entrance is in
-the footer. The note button plays or pauses the optional garden music.
-The small pause control and device reduced-motion preference also work.
-
-Scroll past the swinging jhumars and family invitation to scratch the
-heart or reveal the date with its button. A butterfly flies in and
-settles on each of the four event frames. The live clock, swipeable
-gallery, RSVP, and garden blessing follow.
+LANGUAGE TOGGLE
+- The invitation opens in Kannada (kn) by default.
+- A floating "English" button at the top-left switches the entire invitation
+  (cover, Sanskrit shloka, dates, ceremonies, countdown, gallery, RSVP,
+  blessings modal, and WhatsApp/share messages) into English, and switches
+  to a "ಕನ್ನಡ" button so guests can toggle back anytime.
+- You can also link directly to ?lang=en or ?lang=kn.
 
 EDITING
-Edit invitation-config.js to change the names, parents, venue, dates,
-ceremony times, dress codes, photos, RSVP deadline and host WhatsApp
-number. The reference shows 13 February 2027 at The Oberoi Udaivilas on
-the family invitation and 21 February at The Palace Lawns on the Wedding
-card. The countdown uses that Wedding entry and its +05:30 offset.
-Align these sample values before sending your own invitation.
-
-The default names use custom animated ink PNGs. New names automatically
-use the included local script font with a timed writing reveal. In
-assets/intro are separate left and right doors, two silk panels, the
-pearl valance and the garden scene. assets/lettering holds the writing
-frames and reusable title artwork. The curtains and paper are newly
-generated, and motion timings are reconstructed. The optional music
-is an original quiet instrumental loop.
-
-RSVP
-Set whatsapp to the host's international phone number, digits only.
-Guests can then confirm sending their response in WhatsApp. With the
-number empty, Send RSVP uses the device share sheet or offers a copyable
-message. Blessings can be copied or handed to WhatsApp. The local page
-does not maintain a guest database. For web hosting, upload this entire
-folder with index.html at the root. No install or build command is needed.
+- Edit invitation-config.js to customize both English and Kannada (*Kn)
+  fields: names, parents, dates, venue, ceremony details, gallery captions,
+  RSVP deadline, and host WhatsApp number.
+- Set defaultLang to 'kn' (default) or 'en' in invitation-config.js.

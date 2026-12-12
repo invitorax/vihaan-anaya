@@ -4,15 +4,15 @@ const motionRoot = document.documentElement;
 const motionToggle = find('#motion-toggle');
 const petalField = find('.petal-field');
 
-const petalPositions = [8,90,13,84,20,78,10];
-petalPositions.forEach((edge,index) => {
+const petalPositions = [8, 90, 13, 84, 20, 78, 10];
+petalPositions.forEach((edge, index) => {
   const petal = document.createElement('i');
   const period = 18 + index * 2;
-  petal.style.setProperty('--left',edge + '%');
-  petal.style.setProperty('--size',(8 + index % 4 * 2) + 'px');
-  petal.style.setProperty('--period',period + 's');
-  petal.style.setProperty('--phase',(-period * (index + .4) / petalPositions.length) + 's');
-  petal.style.setProperty('--drift',(index % 2 ? -1 : 1) * (12 + index % 3 * 4) + 'px');
+  petal.style.setProperty('--left', edge + '%');
+  petal.style.setProperty('--size', (8 + index % 4 * 2) + 'px');
+  petal.style.setProperty('--period', period + 's');
+  petal.style.setProperty('--phase', (-period * (index + .4) / petalPositions.length) + 's');
+  petal.style.setProperty('--drift', (index % 2 ? -1 : 1) * (12 + index % 3 * 4) + 'px');
   petalField.append(petal);
 });
 
@@ -45,7 +45,7 @@ if ('IntersectionObserver' in window) {
         revealBlock(target, false);
       }
     }
-  },{rootMargin:'40px 0px 40px 0px',threshold:0.01});
+  }, {rootMargin: '40px 0px 40px 0px', threshold: 0.01});
   revealBlocks.forEach(([blockSel, itemSel]) => {
     document.querySelectorAll(blockSel).forEach(block => {
       const items = [...block.querySelectorAll(itemSel)];
@@ -60,26 +60,30 @@ if ('IntersectionObserver' in window) {
     });
   });
   const ambient = new IntersectionObserver(entries => {
-    for (const {target,isIntersecting} of entries) {
-      target.classList.toggle('in-view',isIntersecting);
+    for (const {target, isIntersecting} of entries) {
+      target.classList.toggle('in-view', isIntersecting);
       if (isIntersecting && !motionIsOff() && blockItems.has(target)) revealBlock(target, true);
     }
-  },{rootMargin:'60px'});
-  [film,find('.blessing'),find('.save-date'),find('.functions'),find('.countdown'),find('.gallery'),find('.rsvp'),find('.farewell'),...document.querySelectorAll('.event')].forEach(scene => {
+  }, {rootMargin: '60px'});
+  [film, find('.blessing'), find('.save-date'), find('.functions'), find('.countdown'), find('.gallery'), find('.rsvp'), find('.farewell'), ...document.querySelectorAll('.event')].forEach(scene => {
     if (scene) ambient.observe(scene);
   });
 } else {
-  [film,find('.blessing'),find('.save-date'),find('.functions'),find('.gallery'),find('.farewell'),...document.querySelectorAll('.event')].forEach(scene => scene?.classList.add('in-view'));
+  [film, find('.blessing'), find('.save-date'), find('.functions'), find('.gallery'), find('.farewell'), ...document.querySelectorAll('.event')].forEach(scene => scene?.classList.add('in-view'));
 }
 
 function refreshMotionControls() {
   const paused = motionIsOff();
   const opened = film.dataset.state === 'open';
-  motionRoot.classList.toggle('invitation-open',opened);
-  motionRoot.classList.toggle('reveal-ready',!paused && 'IntersectionObserver' in window);
+  const isKn = motionRoot.lang === 'kn';
+  const label = isKn
+    ? (paused ? 'ಅನಿಮೇಷನ್ ಮುಂದುವರಿಸಿ' : 'ಅನಿಮೇಷನ್ ನಿಲ್ಲಿಸಿ')
+    : (paused ? 'Resume animations' : 'Pause animations');
+  motionRoot.classList.toggle('invitation-open', opened);
+  motionRoot.classList.toggle('reveal-ready', !paused && 'IntersectionObserver' in window);
   motionToggle.hidden = !opened;
-  motionToggle.setAttribute('aria-label',paused ? 'Resume animations' : 'Pause animations');
-  motionToggle.title = paused ? 'Resume animations' : 'Pause animations';
+  motionToggle.setAttribute('aria-label', label);
+  motionToggle.title = label;
   motionToggle.firstElementChild.textContent = paused ? '▶' : '❚❚';
 }
 
@@ -87,7 +91,7 @@ function refreshMotion() {
   if (motionIsOff()) {
     document.querySelectorAll('.revealing').forEach(node => node.classList.remove('revealing'));
     butterfly.hidden = true;
-    [...countdownValues,photo].forEach(node => node.getAnimations().forEach(animation => animation.cancel()));
+    [...countdownValues, photo].forEach(node => node.getAnimations().forEach(animation => animation.cancel()));
   }
   refreshMotionControls();
 }
@@ -97,8 +101,9 @@ motionToggle.addEventListener('click', () => {
   refreshMotion();
 });
 document.addEventListener('visibilitychange', () => {
-  motionRoot.classList.toggle('backgrounded',document.hidden);
+  motionRoot.classList.toggle('backgrounded', document.hidden);
 });
-film.addEventListener('invitation:opened',refreshMotionControls);
-film.addEventListener('invitation:closed',refreshMotionControls);
+film.addEventListener('invitation:opened', refreshMotionControls);
+film.addEventListener('invitation:closed', refreshMotionControls);
+document.addEventListener('invitation:languagechange', refreshMotionControls);
 refreshMotion();
